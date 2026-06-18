@@ -1,0 +1,313 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar-wrapper {
+  width: 100%;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* =======================
+   TOP NAVBAR
+======================= */
+
+.navbar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 20px;
+}
+
+/* LOGO */
+
+.logo {
+  flex-shrink: 0;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* SEARCH */
+
+.search-box {
+  flex: 1;
+  display: flex;
+  max-width: 700px;
+}
+
+.search-box input {
+  flex: 1;
+  height: 42px;
+  border: 1px solid #ddd;
+  border-right: none;
+  padding: 0 15px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  width: 50px;
+  border: none;
+  background: #ff3f6c;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #e62e5c;
+}
+
+/* RIGHT ICONS */
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-icon {
+  min-width: 75px;
+  height: 42px;
+  border-radius: 30px;
+  background: #f5f5f5;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  text-decoration-line: none;
+}
+
+.nav-icon:hover {
+  background: #ff3f6c;
+}
+
+.nav-icon:hover svg,
+.nav-icon:hover span {
+  color: white;
+}
+
+.nav-icon svg {
+  font-size: 15px;
+  color: #333;
+}
+
+.nav-icon span {
+  font-size: 11px;
+  font-weight: 500;
+  color: #333;
+}
+
+.cart-icon {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -5px;
+  right: 5px;
+
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+  background: #ff3f6c;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 10px;
+}
+
+/* HAMBURGER */
+
+.mobile-btn {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* =======================
+   BOTTOM NAVBAR
+======================= */
+
+.navbar-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  padding: 8px 15px;
+
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+
+  background: #fafafa;
+}
+
+.navbar-bottom a {
+  text-decoration: none;
+  color: #333;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  padding: 8px 18px;
+
+  background: #f1f1f1;
+  border-radius: 4px;
+
+  transition: 0.3s;
+}
+
+.navbar-bottom a:hover {
+  background: #ff3f6c;
+  color: white;
+}
+
+.category-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* =======================
+   MOBILE MENU
+======================= */
+
+.mobile-menu {
+  display: none;
+}
+
+/* =======================
+   TABLET
+======================= */
+
+@media (max-width: 992px) {
+
+  .navbar-bottom {
+    display: none;
+  }
+
+  .mobile-btn {
+    display: block;
+  }
+
+  .search-box {
+    max-width: 300px;
+  }
+
+  .nav-icon {
+    min-width: 50px;
+  }
+
+  .nav-icon span {
+    display: none;
+  }
+
+  .nav-icon link {
+   text-decoration-line: none;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+
+    background: white;
+
+    max-height: 0;
+    overflow: hidden;
+
+    transition: 0.4s ease;
+  }
+
+  .mobile-menu.show {
+    max-height: 700px;
+  }
+
+  .mobile-menu a {
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+  }
+
+  .mobile-menu a:hover {
+    background: #ff3f6c;
+    color: white;
+  }
+}
+
+/* =======================
+   MOBILE
+======================= */
+
+@media (max-width: 768px) {
+
+  .navbar-top {
+    padding: 10px 15px;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .logo img {
+    height: 50px;
+  }
+
+  .nav-icons {
+    gap: 8px;
+  }
+
+  .nav-icon {
+    background: transparent;
+    min-width: auto;
+    height: auto;
+  }
+
+  .nav-icon span {
+    display: none;
+  }
+
+  .cart-badge {
+    top: -8px;
+    right: -10px;
+  }
+}
+
+/* EXTRA SMALL */
+
+@media (max-width: 480px) {
+
+  .logo img {
+    height: 42px;
+  }
+
+  .nav-icon svg {
+    font-size: 18px;
+  }
+
+  .mobile-btn {
+    font-size: 24px;
+  }
+}
