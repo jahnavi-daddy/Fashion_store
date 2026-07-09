@@ -1,36 +1,27 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 import Navbar from "./components/Navbar/Navbar";
-import HeroBanner from "./components/HeroBanner/HeroBanner";
 
+import Home from "./pages/Home/Home";
+import Login from "./pages/Login/Login";
+import Register from "./pages/Register/Register";
+import Wishlist from "./pages/Wishlist/Wishlist";
+import Cart from "./pages/Cart/Cart";
 
-function Home() {
-  return <h1>Home Page</h1>;
-}
-
-function Login() {
-  return <h1>Login Page</h1>;
-}
-
-
-function Cart() {
-  return <h1>Cart Page</h1>;
-}
-
-
-function Wishlist() {
-  return <h1>Wishlist Page</h1>;
-}
+import "./App.css";
 
 function App() {
   return (
     <BrowserRouter>
+      {/* Navbar will appear on every page */}
       <Navbar />
-      <HeroBanner />
+
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/Login" element={<Login />} />
-         <Route path="/Cart" element={<Cart />} />
-          <Route path="/Wishlist" element={<Wishlist />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/wishlist" element={<Wishlist />} />
+        <Route path="/cart" element={<Cart />} />
       </Routes>
     </BrowserRouter>
   );
