@@ -113,7 +113,27 @@
   font-weight: 500;
   color: #333;
 }
+.wishlist-icon{
+  position: relative;
+}
+.wishlist-badge{
+   position: absolute;
+  top: -5px;
+  right: 5px;
 
+  width: 18px;
+  height: 18px;
+
+  border-radius: 50%;
+  background: #ff3f6c;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 10px;
+}
 .cart-icon {
   position: relative;
 }

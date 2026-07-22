@@ -1,0 +1,334 @@
+/* ==========================================
+   Footer Features
+========================================== */
+
+.footer-features{
+    width:100%;
+    background:#fff;
+    border-bottom:1px solid #e5e7eb;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.feature-box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    padding:12px 15px;
+    border-right:1px solid #ececec;
+    transition:.3s;
+}
+
+.feature-box:last-child{
+    border-right:none;
+}
+
+.feature-box:hover{
+    background:#f8fafc;
+}
+
+.feature-icon{
+    font-size:24px;
+    color:#11293b;
+}
+
+.feature-box h4{
+    font-size:13px;
+    font-weight:700;
+    color:#111827;
+    margin-bottom:2px;
+}
+
+.feature-box p{
+    font-size:11px;
+    line-height:1.3;
+    color:#6b7280;
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+.footer{
+    width:100%;
+    background:#11293b;
+    color:#fff;
+}
+
+.footer-container{
+    max-width:1300px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    padding:22px 30px;
+}
+
+.footer-column h3{
+    font-size:15px;
+    margin-bottom:10px;
+    text-transform:uppercase;
+    font-weight:700;
+}
+
+.footer-column a{
+    display:block;
+    text-decoration:none;
+    color:#d1d5db;
+    font-size:13px;
+    margin-bottom:7px;
+    transition:.3s;
+}
+
+.footer-column a:hover{
+    color:#ff3f6c;
+    padding-left:5px;
+}
+
+/* ==========================================
+   Footer Bottom
+========================================== */
+
+.footer-bottom{
+    max-width:1300px;
+    margin:auto;
+    padding:14px 30px;
+    border-top:1px solid rgba(255,255,255,.08);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:18px;
+}
+
+.footer-social h4,
+.footer-payment h4{
+    margin-bottom:12px;
+    font-size:15px;
+}
+
+/* ==========================================
+   Social Icons
+========================================== */
+
+.social-icons{
+    display:flex;
+    gap:12px;
+}
+
+.social-icons a{
+    width:34px;
+    height:34px;
+    font-size:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#1e3a4d;
+    color:#fff;
+    border-radius:50%;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#ff3f6c;
+    transform:translateY(-3px);
+}
+
+/* ==========================================
+   Payment Methods
+========================================== */
+
+.payment-methods{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.payment-methods span{
+    background:#fff;
+    color:#11293b;
+    padding:6px 10px;
+    border-radius:6px;
+    font-size:12px;
+    font-weight:600;
+}
+
+/* ==========================================
+   Copyright
+========================================== */
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.08);
+    text-align:center;
+    padding:10px;
+    color:#cbd5e1;
+    font-size:12px;
+}
+/* ==========================================
+   Responsive - Same Single Line
+========================================== */
+
+@media (max-width:1200px){
+
+.footer-features{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.footer-features::-webkit-scrollbar{
+    display:none;
+}
+
+.feature-box{
+    min-width:250px;
+    flex-shrink:0;
+    border-right:1px solid #ececec;
+}
+
+.footer-container{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    gap:30px;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.footer-container::-webkit-scrollbar{
+    display:none;
+}
+
+.footer-column{
+    min-width:220px;
+    flex-shrink:0;
+}
+
+.footer-bottom{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    gap:30px;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.footer-bottom::-webkit-scrollbar{
+    display:none;
+}
+
+.footer-social,
+.footer-payment{
+    flex-shrink:0;
+}
+
+}
+
+@media (max-width:992px){
+
+.feature-box{
+    min-width:230px;
+}
+
+.footer-column{
+    min-width:210px;
+}
+
+.footer-container{
+    gap:30px;
+}
+
+.footer-bottom{
+    gap:30px;
+}
+
+}
+
+@media (max-width:768px){
+
+.footer-features{
+    padding:15px;
+}
+
+.feature-box{
+    min-width:220px;
+    padding:15px;
+}
+
+.footer-container{
+    padding:25px 15px;
+}
+
+.footer-column{
+    min-width:200px;
+}
+
+.footer-bottom{
+    padding:18px 15px;
+}
+
+}
+
+@media (max-width:576px){
+
+.feature-box{
+    min-width:190px;
+}
+
+.footer-column{
+    min-width:180px;
+}
+
+.feature-icon{
+    font-size:24px;
+}
+
+.footer-column h3{
+    font-size:15px;
+}
+
+.footer-column a{
+    font-size:13px;
+}
+
+.social-icons a{
+    width:35px;
+    height:35px;
+}
+
+.payment-methods span{
+    padding:6px 12px;
+    font-size:12px;
+}
+
+.copyright{
+    font-size:12px;
+}
+
+}
+
+@media (max-width:360px){
+
+.feature-box{
+    min-width:170px;
+}
+
+.footer-column{
+    min-width:170px;
+}
+
+.social-icons a{
+    width:32px;
+    height:32px;
+}
+
+.payment-methods span{
+    padding:5px 10px;
+    font-size:11px;
+}
+
+}

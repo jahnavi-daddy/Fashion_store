@@ -1,0 +1,254 @@
+/* ==================================
+   Trending Products
+================================== */
+
+.trending-products{
+    width:100%;
+    padding:30px 20px;
+    background:#fafafa;
+}
+
+.trending-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+    gap:20px;
+}
+
+.trending-header h2{
+    font-size:32px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:8px;
+}
+
+.trending-header p{
+    color:#777;
+    font-size:16px;
+}
+
+.view-all-btn{
+    padding:10px 22px;
+    border:none;
+    border-radius:8px;
+    background:#ff3f6c;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.view-all-btn:hover{
+    background:#e62e5c;
+}
+
+/* ==================================
+   Horizontal Product Slider
+================================== */
+
+.trending-grid{
+    display:flex;
+    align-items:stretch;
+    gap:20px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding:10px 2px 15px;
+
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+}
+
+.trending-grid::-webkit-scrollbar{
+    display:none;
+}
+
+/* Equal Card Size */
+
+.trending-grid .product-card{
+    flex:0 0 250px;
+}
+
+/* ==================================
+   Large Desktop
+================================== */
+
+@media(min-width:1400px){
+
+.trending-products{
+    max-width:1400px;
+    margin:auto;
+}
+
+.trending-grid{
+    gap:24px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 260px;
+}
+
+}
+
+/* ==================================
+   Desktop
+================================== */
+
+@media(max-width:1200px){
+
+.trending-products{
+    padding:50px 18px;
+}
+
+.trending-header h2{
+    font-size:30px;
+}
+
+.trending-grid{
+    gap:20px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 240px;
+}
+
+}
+
+/* ==================================
+   Laptop
+================================== */
+
+@media(max-width:992px){
+
+.trending-products{
+    padding:45px 16px;
+}
+
+.trending-header h2{
+    font-size:28px;
+}
+
+.trending-header p{
+    font-size:15px;
+}
+
+.view-all-btn{
+    padding:9px 18px;
+    font-size:14px;
+}
+
+.trending-grid{
+    gap:18px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 220px;
+}
+
+}
+
+/* ==================================
+   Tablet
+================================== */
+
+@media(max-width:768px){
+
+.trending-products{
+    padding:35px 15px;
+}
+
+.trending-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.trending-header h2{
+    font-size:25px;
+}
+
+.trending-header p{
+    font-size:14px;
+}
+
+.view-all-btn{
+    padding:8px 16px;
+    font-size:14px;
+}
+
+.trending-grid{
+    gap:16px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 205px;
+}
+
+}
+
+/* ==================================
+   Mobile
+================================== */
+
+@media(max-width:576px){
+
+.trending-products{
+    padding:30px 12px;
+}
+
+.trending-header h2{
+    font-size:22px;
+}
+
+.trending-header p{
+    font-size:13px;
+}
+
+.view-all-btn{
+    padding:8px 14px;
+    font-size:13px;
+}
+
+.trending-grid{
+    gap:14px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 190px;
+}
+
+}
+
+/* ==================================
+   Small Mobile
+================================== */
+
+@media(max-width:400px){
+
+.trending-products{
+    padding:25px 10px;
+}
+
+.trending-header h2{
+    font-size:20px;
+}
+
+.trending-grid{
+    gap:12px;
+}
+
+.trending-grid .product-card{
+    flex:0 0 175px;
+}
+
+}
+
+@media(max-width:320px){
+
+.trending-grid .product-card{
+    flex:0 0 160px;
+}
+
+}

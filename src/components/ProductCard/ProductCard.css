@@ -1,0 +1,370 @@
+/* ===========================
+   Product Card
+=========================== */
+
+.product-card {
+    width: 100%;
+    max-width: 290px;
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* ===========================
+   Badge
+=========================== */
+
+.product-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    z-index: 100;
+}
+
+.product-badge.hot {
+    background: #ff3f6c;
+}
+
+.product-badge.new {
+    background: #28a745;
+}
+
+.product-badge.sale {
+    background: #ff9800;
+}
+
+/* ===========================
+   Wishlist
+=========================== */
+
+.wishlist-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    z-index: 100;
+    transition: .3s;
+}
+
+.wishlist-btn svg {
+    font-size: 18px;
+    color: #777;
+    transition: .3s;
+}
+
+.wishlist-btn:hover {
+    transform: scale(1.12);
+}
+
+.wishlist-btn:hover svg {
+    color: #ff3f6c;
+}
+
+/* Active Heart */
+
+.wishlist-btn.active svg {
+    color: #ff3f6c;
+}
+
+/* ===========================
+   Product Image
+=========================== */
+
+.product-image {
+    height: 170px;
+    background: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 10px;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+    transition: .35s ease;
+    z-index: 1;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* ===========================
+   Product Details
+=========================== */
+
+.product-details {
+    padding: 12px;
+}
+
+.category {
+    color: #ff3f6c;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.product-details h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #222;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+/* ===========================
+   Rating
+=========================== */
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.star {
+    color: #f8b400;
+}
+
+.rating span {
+    font-weight: 600;
+}
+
+.rating small {
+    color: #777;
+}
+
+/* ===========================
+   Price
+=========================== */
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.new-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111;
+}
+
+.old-price {
+    font-size: 14px;
+    color: #888;
+    text-decoration: line-through;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.product-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.details-btn,
+.cart-btn {
+    flex: 1;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.details-btn {
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+}
+
+.details-btn:hover {
+    background: #fff1f4;
+    color: #ff3f6c;
+    border-color: #ff3f6c;
+}
+
+.cart-btn {
+    border: none;
+    background: #ff3f6c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.cart-btn:hover {
+    background: #e62e5c;
+}
+
+/* ===========================
+   Laptop
+=========================== */
+
+@media (max-width:992px){
+
+.product-card{
+    max-width:250px;
+}
+
+.product-image{
+    height:160px;
+}
+
+.product-image img{
+    height:130px;
+}
+
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width:768px){
+
+.product-card{
+    max-width:240px;
+}
+
+.product-image{
+    height:150px;
+}
+
+.product-image img{
+    height:120px;
+}
+
+.product-details{
+    padding:10px;
+}
+
+.product-details h3{
+    font-size:14px;
+}
+
+.category{
+    font-size:11px;
+}
+
+.rating{
+    font-size:12px;
+}
+
+.new-price{
+    font-size:18px;
+}
+
+.old-price{
+    font-size:13px;
+}
+
+.details-btn,
+.cart-btn{
+    height:36px;
+    font-size:12px;
+}
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width:576px){
+
+.product-card{
+    max-width:300px;
+}
+
+.product-image{
+    height:180px;
+}
+
+.product-image img{
+    height:145px;
+}
+
+.product-buttons{
+    display:flex;
+    flex-direction:row;
+    gap:6px;
+}
+
+.details-btn,
+.cart-btn{
+    height:36px;
+    font-size:12px;
+}
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:360px){
+
+.product-card{
+    max-width:270px;
+}
+
+.product-image{
+    height:160px;
+}
+
+.product-image img{
+    height:130px;
+}
+
+.details-btn,
+.cart-btn{
+    height:34px;
+    font-size:11px;
+}
+
+.wishlist-btn{
+    width:32px;
+    height:32px;
+}
+
+.wishlist-btn svg{
+    font-size:16px;
+}
+
+}

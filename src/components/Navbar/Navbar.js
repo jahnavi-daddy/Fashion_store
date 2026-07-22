@@ -10,11 +10,18 @@ import {
 
 import { Link } from "react-router-dom";
 
+import { useWishlist } from "../../context/WishlistContext";
+import { useCart } from "../../context/CartContext";
+
 import "./Navbar.css";
 import logo from "../../assets/images/icons/logo.png";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  // Context
+  const { wishlist } = useWishlist();
+  const { cart } = useCart();
 
   const categories = [
     "Men",
@@ -31,7 +38,7 @@ const Navbar = () => {
   return (
     <>
       <header className="navbar-wrapper">
-        
+
         {/* TOP NAVBAR */}
         <div className="navbar-top">
 
@@ -55,24 +62,43 @@ const Navbar = () => {
           {/* RIGHT ICONS */}
           <div className="nav-icons">
 
+            {/* Login */}
             <Link to="/login" className="nav-icon">
               <FaUser />
               <span>Login</span>
             </Link>
 
-            <Link to="/wishlist" className="nav-icon">
+            {/* Wishlist */}
+            <Link to="/wishlist" className="nav-icon wishlist-icon">
+
               <FaHeart />
+
+              {wishlist.length > 0 && (
+                <span className="wishlist-badge">
+                  {wishlist.length}
+                </span>
+              )}
+
               <span>Wishlist</span>
+
             </Link>
 
+            {/* Cart */}
             <Link to="/cart" className="nav-icon cart-icon">
+
               <FaShoppingCart />
+
+              {cart.length > 0 && (
+                <span className="cart-badge">
+                  {cart.length}
+                </span>
+              )}
+
               <span>Cart</span>
 
-              <div className="cart-badge">2</div>
             </Link>
 
-            {/* MOBILE BUTTON */}
+            {/* Mobile Button */}
             <button
               className="mobile-btn"
               onClick={() => setMenuOpen(!menuOpen)}
@@ -83,7 +109,7 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* BOTTOM NAVBAR */}
+        {/* Bottom Navbar */}
         <div className="navbar-bottom">
 
           <Link to="/categories" className="category-link">
@@ -101,9 +127,11 @@ const Navbar = () => {
           ))}
 
         </div>
+
       </header>
 
-      {/* MOBILE MENU */}
+      {/* Mobile Menu */}
+
       <div className={`mobile-menu ${menuOpen ? "show" : ""}`}>
 
         <Link to="/categories" onClick={closeMenu}>
@@ -125,11 +153,11 @@ const Navbar = () => {
         </Link>
 
         <Link to="/wishlist" onClick={closeMenu}>
-          Wishlist
+          Wishlist ({wishlist.length})
         </Link>
 
         <Link to="/cart" onClick={closeMenu}>
-          Cart
+          Cart ({cart.length})
         </Link>
 
         <Link to="/register" onClick={closeMenu}>

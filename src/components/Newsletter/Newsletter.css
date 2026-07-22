@@ -1,0 +1,309 @@
+/* ===========================
+   Newsletter
+=========================== */
+
+.newsletter{
+    width:100%;
+    margin:20px 0;
+    padding:30px;
+    background:linear-gradient(to right,#fff7f8,#ffeef2);
+    border-radius:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+}
+
+/* Left */
+
+.newsletter-left{
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    min-width:0;
+}
+
+.newsletter-icon{
+    width:72px;
+    height:72px;
+    background:#ff3f6c;
+    color:#fff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    flex-shrink:0;
+}
+
+.newsletter-content{
+    min-width:0;
+}
+
+.newsletter-left h2{
+    font-size:30px;
+    color:#222;
+    margin-bottom:6px;
+}
+
+.newsletter-left p{
+    color:#666;
+    line-height:1.5;
+    font-size:15px;
+}
+
+/* Form */
+
+.newsletter-form{
+    flex:1.2;
+    display:flex;
+    align-items:center;
+    min-width:300px;
+}
+
+.newsletter-form input{
+    flex:1;
+    height:55px;
+    border:1px solid #ddd;
+    border-right:none;
+    border-radius:8px 0 0 8px;
+    padding:0 18px;
+    font-size:15px;
+    outline:none;
+}
+
+.newsletter-form button{
+    width:170px;
+    height:55px;
+    border:none;
+    background:#ff3f6c;
+    color:#fff;
+    font-size:15px;
+    font-weight:600;
+    border-radius:0 8px 8px 0;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.newsletter-form button:hover{
+    background:#e62e5c;
+}
+
+/* Messages */
+
+.success-msg{
+    width:100%;
+    margin-top:15px;
+    color:#28a745;
+    font-weight:600;
+}
+
+.error-msg{
+    width:100%;
+    margin-top:15px;
+    color:#ff3f3f;
+    font-weight:600;
+}
+
+/* ===========================
+   Large Desktop
+=========================== */
+
+@media(min-width:1400px){
+
+.newsletter{
+    max-width:1400px;
+    margin:50px auto;
+}
+
+}
+
+/* ===========================
+   Desktop
+=========================== */
+
+@media(max-width:1200px){
+
+.newsletter{
+    padding:25px;
+}
+
+.newsletter-left h2{
+    font-size:28px;
+}
+
+.newsletter-form button{
+    width:160px;
+}
+
+}
+
+/* ===========================
+   Laptop
+=========================== */
+
+@media(max-width:992px){
+
+.newsletter{
+    padding:22px;
+    gap:18px;
+}
+
+.newsletter-icon{
+    width:64px;
+    height:64px;
+    font-size:26px;
+}
+
+.newsletter-left h2{
+    font-size:24px;
+}
+
+.newsletter-left p{
+    font-size:14px;
+}
+
+.newsletter-form{
+    min-width:260px;
+}
+
+.newsletter-form input{
+    height:50px;
+}
+
+.newsletter-form button{
+    width:145px;
+    height:50px;
+}
+
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media(max-width:768px){
+
+.newsletter{
+    padding:18px;
+    gap:15px;
+}
+
+.newsletter-icon{
+    width:55px;
+    height:55px;
+    font-size:22px;
+}
+
+.newsletter-left h2{
+    font-size:20px;
+}
+
+.newsletter-left p{
+    font-size:13px;
+}
+
+.newsletter-form{
+    min-width:220px;
+}
+
+.newsletter-form input{
+    height:45px;
+    font-size:13px;
+    padding:0 12px;
+}
+
+.newsletter-form button{
+    width:120px;
+    height:45px;
+    font-size:13px;
+}
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media(max-width:576px){
+
+.newsletter{
+    padding:15px 12px;
+    gap:12px;
+}
+
+.newsletter-icon{
+    width:48px;
+    height:48px;
+    font-size:18px;
+}
+
+.newsletter-left{
+    gap:10px;
+}
+
+.newsletter-left h2{
+    font-size:17px;
+}
+
+.newsletter-left p{
+    font-size:12px;
+}
+
+.newsletter-form{
+    min-width:180px;
+}
+
+.newsletter-form input{
+    height:40px;
+    padding:0 10px;
+    font-size:12px;
+}
+
+.newsletter-form button{
+    width:95px;
+    height:40px;
+    font-size:12px;
+}
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media(max-width:360px){
+
+.newsletter{
+    padding:12px 10px;
+    gap:8px;
+}
+
+.newsletter-icon{
+    width:42px;
+    height:42px;
+    font-size:16px;
+}
+
+.newsletter-left h2{
+    font-size:15px;
+}
+
+.newsletter-left p{
+    font-size:11px;
+}
+
+.newsletter-form input{
+    height:36px;
+    font-size:11px;
+}
+
+.newsletter-form button{
+    width:80px;
+    height:36px;
+    font-size:11px;
+}
+
+}

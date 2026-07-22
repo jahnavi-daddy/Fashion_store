@@ -5,10 +5,14 @@ import "@testing-library/jest-dom";
 import { BrowserRouter } from "react-router-dom";
 import CategorySection from "./CategorySection";
 
-// Helper function
 const renderCategorySection = () => {
   return render(
-    <BrowserRouter>
+    <BrowserRouter
+      future={{
+        v7_startTransition: true,
+        v7_relativeSplatPath: true,
+      }}
+    >
       <CategorySection />
     </BrowserRouter>
   );
@@ -21,36 +25,33 @@ describe("CategorySection Component", () => {
     expect(document.body).toBeInTheDocument();
   });
 
-  test("TC_CAT_002 - displays at least one heading", () => {
+  test("TC_CAT_002 - displays headings", () => {
     renderCategorySection();
 
-    const headings = screen.getAllByRole("heading");
-    expect(headings.length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("heading").length).toBeGreaterThan(0);
   });
 
   test("TC_CAT_003 - displays images", () => {
     renderCategorySection();
 
-    const images = screen.getAllByRole("img");
-    expect(images.length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("img").length).toBeGreaterThan(0);
   });
 
   test("TC_CAT_004 - displays links", () => {
     renderCategorySection();
 
-    const links = screen.getAllByRole("link");
-    expect(links.length).toBeGreaterThan(0);
+    expect(screen.getAllByRole("link").length).toBeGreaterThan(0);
   });
 
-  test("TC_CAT_005 - component renders without crashing", () => {
+  test("TC_CAT_005 - renders section", () => {
     const { container } = renderCategorySection();
 
-    expect(container).toBeInTheDocument();
+    expect(container.firstChild).toBeInTheDocument();
   });
 
-  test("TC_CAT_006 - section exists", () => {
+  test("TC_CAT_006 - renders without crashing", () => {
     const { container } = renderCategorySection();
 
-    expect(container.firstChild).toBeTruthy();
+    expect(container).toBeTruthy();
   });
 });

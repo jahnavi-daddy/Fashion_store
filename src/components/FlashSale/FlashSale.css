@@ -1,0 +1,416 @@
+/* ==================================
+   Flash Sale Section
+================================== */
+
+.flash-sale{
+    width:100%;
+    padding:25px 20px;
+    background:#fff;
+}
+
+/* ==================================
+   Header
+================================== */
+
+.flash-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+    gap:20px;
+}
+
+.flash-header h2{
+    font-size:32px;
+    font-weight:700;
+    color:#222;
+}
+
+.flash-header p{
+    color:#666;
+    margin-top:5px;
+}
+
+.view-all-btn{
+    border:none;
+    background:#ff3f6c;
+    color:#fff;
+    padding:12px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.view-all-btn:hover{
+    background:#11293b;
+}
+
+/* ==================================
+   Flash Banner
+================================== */
+
+.flash-banner{
+    background:linear-gradient(90deg,#ff1744,#ff5c8d);
+    border-radius:18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:35px;
+    color:#fff;
+    margin-bottom:35px;
+    overflow:hidden;
+    position:relative;
+}
+
+.flash-left h5{
+    font-size:22px;
+}
+
+.flash-left h2{
+    margin-top:10px;
+    font-size:30px;
+}
+
+.flash-left h1{
+    margin:8px 0 20px;
+    font-size:58px;
+}
+
+.flash-left button{
+    padding:14px 34px;
+    border:none;
+    border-radius:8px;
+    background:#11293b;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.flash-left button:hover{
+    background:#091728;
+}
+
+.flash-center{
+    text-align:center;
+}
+
+.flash-center p{
+    margin-bottom:18px;
+    font-size:18px;
+}
+
+/* ==================================
+   Timer
+================================== */
+
+.timer-wrapper{
+    display:flex;
+    gap:15px;
+}
+
+.time-box{
+    width:78px;
+    height:90px;
+    background:#fff;
+    color:#111;
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.time-box h2{
+    font-size:34px;
+    margin:0;
+}
+
+.time-box p{
+    font-size:13px;
+    margin-top:5px;
+}
+
+/* ==================================
+   Banner Image
+================================== */
+
+.flash-right{
+    position:relative;
+}
+
+.flash-right img{
+    width:260px;
+}
+
+.discount-circle{
+    position:absolute;
+    top:10px;
+    right:-15px;
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#fff;
+    color:#ff3f6c;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+/* ==================================
+   Horizontal Product Slider
+================================== */
+
+.flash-products{
+    display:flex;
+    align-items:stretch;
+    gap:20px;
+    overflow-x:auto;
+    overflow-y:hidden;
+    scroll-behavior:smooth;
+    padding:10px 2px 15px;
+    scrollbar-width:none;
+    -ms-overflow-style:none;
+}
+
+.flash-products::-webkit-scrollbar{
+    display:none;
+}
+
+.flash-products .product-card{
+    flex:0 0 250px;
+}
+
+/* ==================================
+   Large Desktop
+================================== */
+
+@media(min-width:1400px){
+
+.flash-sale{
+    max-width:1400px;
+    margin:auto;
+}
+
+.flash-products .product-card{
+    flex:0 0 260px;
+}
+
+}
+
+/* ==================================
+   Desktop
+================================== */
+
+@media(max-width:1200px){
+
+.flash-header h2{
+    font-size:30px;
+}
+
+.flash-left h1{
+    font-size:48px;
+}
+
+.flash-products .product-card{
+    flex:0 0 240px;
+}
+
+}
+
+/* ==================================
+   Laptop
+================================== */
+
+@media(max-width:992px){
+
+.flash-header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.flash-banner{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+}
+
+.flash-right img{
+    width:220px;
+}
+
+.flash-left h1{
+    font-size:42px;
+}
+
+.flash-products .product-card{
+    flex:0 0 220px;
+}
+
+}
+
+/* ==================================
+   Tablet
+================================== */
+
+@media(max-width:768px){
+
+.flash-sale{
+    padding:35px 15px;
+}
+
+.flash-header h2{
+    font-size:26px;
+}
+
+.view-all-btn{
+    padding:10px 20px;
+}
+
+.flash-banner{
+    padding:25px;
+}
+
+.timer-wrapper{
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    width:70px;
+    height:80px;
+}
+
+.time-box h2{
+    font-size:28px;
+}
+
+.flash-left h1{
+    font-size:38px;
+}
+
+.flash-left h2{
+    font-size:24px;
+}
+
+.flash-right img{
+    width:200px;
+}
+
+.flash-products .product-card{
+    flex:0 0 205px;
+}
+
+}
+
+/* ==================================
+   Mobile
+================================== */
+
+@media(max-width:576px){
+
+.flash-sale{
+    padding:25px 12px;
+}
+
+.flash-header{
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+.flash-header h2{
+    font-size:22px;
+}
+
+.view-all-btn{
+    width:100%;
+}
+
+.flash-banner{
+    padding:20px;
+}
+
+.flash-left h5{
+    font-size:18px;
+}
+
+.flash-left h2{
+    font-size:22px;
+}
+
+.flash-left h1{
+    font-size:32px;
+}
+
+.flash-left button{
+    padding:10px 22px;
+}
+
+.timer-wrapper{
+    gap:10px;
+}
+
+.time-box{
+    width:60px;
+    height:70px;
+}
+
+.time-box h2{
+    font-size:22px;
+}
+
+.time-box p{
+    font-size:11px;
+}
+
+.flash-right img{
+    width:170px;
+}
+
+.discount-circle{
+    width:70px;
+    height:70px;
+    font-size:14px;
+}
+
+.flash-products .product-card{
+    flex:0 0 190px;
+}
+
+}
+
+/* ==================================
+   Small Mobile
+================================== */
+
+@media(max-width:400px){
+
+.flash-left h1{
+    font-size:28px;
+}
+
+.flash-products .product-card{
+    flex:0 0 175px;
+}
+
+.time-box{
+    width:55px;
+    height:65px;
+}
+
+.time-box h2{
+    font-size:20px;
+}
+
+}
+
+@media(max-width:320px){
+
+.flash-products .product-card{
+    flex:0 0 160px;
+}
+
+}
